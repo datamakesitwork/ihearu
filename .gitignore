@@ -1,0 +1,7 @@
+ihearu_state/
+*_state/
+__pycache__/
+*.pyc
+demo/
+proof/
+*.wav

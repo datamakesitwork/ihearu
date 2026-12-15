@@ -1,0 +1,8 @@
+# Optional audio front end (IHearU works without it on transcribed moments).
+# On the RTX PRO 6000 (Blackwell) install PyTorch built for CUDA 12.8 first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch
+transformers
+soundfile
+numpy
+huggingface_hub

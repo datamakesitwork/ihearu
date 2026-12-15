@@ -1,0 +1,8 @@
+{
+  "name": "ihearu",
+  "display_name": "IHearU",
+  "version": "0.1.0",
+  "description": "Every child has a language. This learns theirs. A private glossary of a child's own words: PPLX 27B suggests what new sounds probably mean from the confirmed glossary and the situation, with reasons and confidence, or says it doesn't know; the family confirms; the glossary grows. It also writes plain-words notes and a printable card for caregivers. Runs entirely on this computer. Needs the ihearu local MCP server (see README).",
+  "author": "DATA Makes It Work",
+  "license": "Apache-2.0"
+}
