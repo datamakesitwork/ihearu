@@ -103,7 +103,7 @@ Harness numbers on the default synthetic week (stand-in agent, measured on this 
 
 | | Right meaning first: code alone | Right meaning first: stand-in using the situation | Top 3 |
 |---|---|---|---|
-| Text path (simulated recogniser errors) | 69.5% | 82.2% | 92.4% |
+| Text path (simulated recogniser errors) | 68.6% | 82.2% | 93.2% |
 | Audio path (Kokoro clips through wav2vec2) | 58.5% | 68.6% | 81.4% |
 
 The recogniser hears Kokoro's clips with an average sound distance of 0.29 from what was spoken (0 is identical), against

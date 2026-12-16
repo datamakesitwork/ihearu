@@ -220,7 +220,7 @@ def distance(a, b) -> float:
 
 def nearest_other(p, rng: random.Random):
     """A phone that sounds close to p (for simulating transcription errors)."""
-    pool = sorted((x for x in (VOWELS if is_vowel(p) else CONS) if x != p), key=lambda x: sub_cost(p, x))
+    pool = sorted((x for x in (VOWELS if is_vowel(p) else CONS) if x != p), key=lambda x: (sub_cost(p, x), x))
     return rng.choice(pool[:3])
 
 
